@@ -1,5 +1,6 @@
 # Plainform
 
+---
 >
 AI Use Disclaimer;
 >
@@ -7,6 +8,7 @@ AI Use Disclaimer;
 - The documentation was initially created by AI and edited by the author of the project
 - AI Assistant; Claude Sonnet 5.5
 
+---
 
 **Plainform is a form in one plain YAML file.** It reads top to bottom like the form it produces, uses Markdown only for text, and is meant to be easy to write by hand, easy to read raw, and easy to implement.
 
